@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 5, 5, 5;
+  --background-end-rgb: 5, 5, 5;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-start-rgb));
+  overflow-x: hidden; /* Prevent horizontal scroll on mobile */
+}
+
+/* Typography Overrides to use the new fonts */
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-oswald), sans-serif;
+}
+
+body, p, span, div {
+  font-family: var(--font-inter), sans-serif;
+}
+
+/* Custom Scrollbar for that premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B91C1C; /* Matches the red accent */
+}
+
+/* Utility to ensure videos fit container */
+video {
+  object-fit: cover;
+}
